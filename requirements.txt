@@ -1,0 +1,38 @@
+# Core dependencies
+# Note: Requires Python 3.9+
+
+# Audio processing
+pyaudio
+numpy
+scipy
+
+# Wake word detection
+pvporcupine
+
+# Speech-to-Text
+faster-whisper
+# Alternative: openai-whisper
+
+# Async support
+# asyncio (built-in with Python 3.9+, no need to install)
+aiofiles
+
+# Configuration
+python-dotenv
+pydantic
+pydantic-settings
+
+# Utilities
+typing-extensions
+
+# Optional: For better audio handling
+sounddevice  # Alternative to pyaudio
+# wave (built-in with Python, no need to install)
+
+# Optional: Better terminal output
+colorama
+
+# Development dependencies (optional)
+pytest
+pytest-asyncio
+black
